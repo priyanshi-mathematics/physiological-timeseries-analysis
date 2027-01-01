@@ -1,43 +1,55 @@
-# physiological-timeseries-analysis
-# Physiological Time-Series Analysis Using Python
+# Physiological Time-Series Analysis
+
+A research-oriented Python project exploring simulated physiological time-series data, missing observations, multivariate relationships, and an assumed causal system.
 
 ## Project Overview
 
-This project explores simulated physiological time-series data using Python. It focuses on understanding heart-rate patterns, analysing variations over time, and investigating how missing observations affect data analysis.
+This project demonstrates introductory techniques for analysing physiological variables such as heart rate, activity level, and oxygen demand using simulated data.
 
-## Objectives
+**Note:** All observations are artificially generated. No real patient data is used.
 
-- Generate and explore simulated heart-rate data.
-- Analyse physiological patterns using basic statistical methods.
-- Visualise time-series observations.
-- Introduce missing observations and study their effects.
-- Compare complete and incomplete datasets.
+## Experiments
+
+### 1. Missing Data Analysis
+- Generated simulated heart-rate time-series data.
+- Introduced missing observations.
+- Applied linear interpolation to handle missing values.
+- Evaluated interpolation using Mean Absolute Error (MAE) and Root Mean Squared Error (RMSE).
+- Visualised the original and interpolated time series.
+
+### 2. Multivariate Time-Series Analysis
+- Simulated activity level and heart-rate observations.
+- Explored relationships through visualisation and correlation analysis.
+- Applied simple linear regression.
+- Obtained an estimated coefficient of approximately 3.7135 and an R² of approximately 0.7611 on the simulated dataset.
+
+### 3. Simulated Causal System
+- Constructed an assumed system: Activity → Heart Rate → Oxygen Demand.
+- Examined relationships using correlation analysis and multiple linear regression.
+- Explored a simulated intervention that increased activity while holding the noise terms fixed.
+- Under the assumed equations, this intervention produces an expected heart-rate increase of 8 units and an oxygen-demand increase of 4 units.
+
+These results demonstrate the behaviour of the simulated system, not empirically established causal effects.
 
 ## Tools and Technologies
-
 - Python
 - NumPy
 - Pandas
 - Matplotlib
-- Jupyter Notebook
+- Scikit-learn
+- Google Colab
+- GitHub
 
-## Methodology
+## Limitations
+- All data are simulated.
+- The causal structure is assumed and built into the data-generating process.
+- Correlation and regression alone cannot establish causality.
+- This is an introductory educational project, not a validated clinical model.
 
-1. Generate a simulated physiological dataset.
-2. Perform basic data exploration and statistical analysis.
-3. Visualise heart-rate trends.
-4. Introduce missing observations.
-5. Compare the original and incomplete datasets.
-
-## Expected Outcome
-
-The project aims to develop practical skills in Python-based data analysis and provide an introductory understanding of challenges associated with physiological time-series data.
-
-## Project Status
-
-Currently in development.
+## Future Work
+- Explore formal causal inference methods.
+- Investigate more realistic missing-data mechanisms and sensor noise.
+- Extend the analysis to suitable real-world longitudinal datasets.
 
 ## Author
-
-Priyanshi Saini  
-MSc Mathematics Graduate
+Priyanshi Saini
